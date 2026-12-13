@@ -1,0 +1,4 @@
+.vercel/
+downloads/
+*.exe
+*.zip
